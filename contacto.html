@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto | JC PowerConnect</title>
+  <link rel="stylesheet" href="css/styles.css" />
+   <link rel="icon" href="img/jcpower.png" />
+</head>
+<body>
+<header class="topbar">
+  <div class="container between center-v">
+    <a class="brand" href="index.html"><img class="brand-logo" src="img/jcpower.png" alt=""><span>JC PowerConnect</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="contacto.html" class="active btn btn-sm">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Hablemos</h1>
+    <p class="lead">Cuéntanos tu necesidad y te asesoramos sin costo.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2">
+    <form class="form" id="contactForm" action="mailto:jcpowerconnect2.0@gmail.com" method="post" enctype="text/plain">
+      <label>Nombre
+        <input type="text" name="Nombre" required>
+      </label>
+      <label>Correo
+        <input type="email" name="Correo" required>
+      </label>
+      <label>Teléfono
+        <input type="tel" name="Teléfono">
+      </label>
+      <label>Mensaje
+        <textarea name="Mensaje" rows="5" required></textarea>
+      </label>
+      <button type="submit" class="btn">Enviar</button>
+      <p class="muted">O escríbenos por WhatsApp con el botón flotante.</p>
+    </form>
+
+    <div>
+      <div class="contact-card">
+        <h3>Datos de contacto</h3>
+        <ul class="list">
+          <li><strong>Correo:</strong> <a href="mailto:jcpowerconnect2.0@gmail.com">jcpowerconnect2.0@gmail.com</a></li>
+          <li><strong>Teléfono:</strong> <a href="tel:+573123314116">+57 312 331 4116</a></li>
+          <li><strong>Ubicación:</strong> Bogotá D.C — Colombia</li>
+        </ul>
+      </div>
+
+      <div class="map">
+        <iframe title="Mapa Bogotá" src="https://www.google.com/maps?q=Bogot%C3%A1%20D.C&z=12&output=embed" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="copy">© <span id="year"></span> JC PowerConnect</div>
+</footer>
+<a id="waFloat" class="wa-float" href="#" target="_blank" rel="noopener">✆</a>
+<script src="js/main.js"></script>
+</body>
+</html>
